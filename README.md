@@ -1,5 +1,7 @@
 # Stunt Park
 
+[Play the live game](https://stunt-park-3d.vercel.app)
+
 A small 3D car driving game with ramps, boost pads and golden rings. Built with Three.js and plain HTML, CSS and JavaScript. There is no build step.
 
 ## Controls
