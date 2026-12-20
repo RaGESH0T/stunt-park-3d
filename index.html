@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stunt Park · 3D Ramp Driving</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.module.min.js" } }
+  </script>
+</head>
+<body>
+  <canvas id="game" aria-label="3D ramp driving game"></canvas>
+
+  <div class="hud">
+    <header class="panel brand">
+      <div class="brand-title">STUNT<span>PARK</span></div>
+      <div class="brand-sub">3D RAMP PLAYGROUND</div>
+      <div class="controls" aria-label="Controls">
+        <span class="keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span>
+        <span>Drive</span>
+        <span class="sep"></span>
+        <span class="keys"><kbd>R</kbd></span>
+        <span>Reset car</span>
+      </div>
+    </header>
+
+    <aside class="panel stats" id="stats">
+      <div class="stat">
+        <span class="ring-mark" aria-hidden="true"></span>
+        <div>
+          <div class="stat-label">RINGS</div>
+          <div class="stat-value"><span id="ringCount">0</span><span class="stat-total">/ <span id="ringTotal">18</span></span></div>
+        </div>
+      </div>
+      <div class="divider"></div>
+      <div class="stat">
+        <div>
+          <div class="stat-label">BEST AIR</div>
+          <div class="stat-value"><span id="bestAir">0.0</span><span class="stat-total">s</span></div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="toast" id="toast" aria-live="polite"></div>
+
+    <div class="panel speedo" id="speedo">
+      <div class="boost-tag">BOOST</div>
+      <div class="speed-row"><span id="speed">0</span><span class="speed-unit">KM/H</span></div>
+      <div class="speed-label" id="speedLabel">READY</div>
+      <div class="boost-track"><div class="boost-fill" id="boostFill"></div></div>
+    </div>
+
+    <div class="hint" id="hint">Hit a glowing pad to boost. Jump the ramps and grab the golden rings.</div>
+  </div>
+
+  <script type="module" src="./game.js"></script>
+</body>
+</html>
